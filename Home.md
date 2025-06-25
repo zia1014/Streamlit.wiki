@@ -22,16 +22,6 @@
 </details>
 
 <details>
-<summary> 컨텍스트 경계 불일치 </summary>
-
-- [[Dirty Dancing OAuth Flow Hijacking|Dirty Dancing OAuth Flow Hijacking]]
-- [[OAuth “Non-Happy Path” Account Takeover|OAuth “Non-Happy Path” Account Takeover]]
-- [[Click Jacking|Click Jacking ]]
-- etc
-
-</details>
-
-<details>
 <summary> etc </summary>
 
 - etc
