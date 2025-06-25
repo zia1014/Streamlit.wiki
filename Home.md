@@ -6,6 +6,8 @@
 - [[HTTP Request Smuggling|HTTP Request Smuggling]]
 - [[CPDoS|CPDoS]]
 - [[XMPP Stanza Smuggling|XMPP Stanza Smuggling]]
+- [[XML Signature Wrapping|XML Signature Wrapping]]
+etc
 
 </details>
 
